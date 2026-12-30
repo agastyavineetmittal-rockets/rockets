@@ -1,0 +1,16 @@
+body{
+	background-color : #baf5f5;
+	font-family : "Times New Roman", Times, "serif";
+}
+h1:hover{
+	background-color:lightseagreen;}
+p:hover{
+	font-size: 15pt;
+}
+ol:hover{
+	font-size: 15pt;
+}
+th:hover{color:orange;
+	font-size: 18pt;
+
+}
